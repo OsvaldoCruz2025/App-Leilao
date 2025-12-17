@@ -1,0 +1,80 @@
+.auctionGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  width: 100%;
+  gap: 15px 20px;
+  padding: 20px 40px;
+  box-sizing: border-box;
+}
+
+.card {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.cardContent {
+  padding: 12px 18px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card h2 {
+  font-size: 1.1rem;
+  margin: 5px 0;
+  font-weight: 700;
+}
+
+.card p {
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+  font-size: 0.9rem;
+}
+
+.tag {
+  background: #0077ff;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  width: fit-content;
+  margin-top: auto;
+}
+
+.btnLance {
+  border: none;
+  background: #0a9e00;
+  color: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background .2s;
+}
+
+.btnLance:hover {
+  background: #0bb500;
+}

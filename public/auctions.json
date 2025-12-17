@@ -1,0 +1,279 @@
+[
+  {
+    "id": 1,
+    "titulo": "Casa moderna em condomínio",
+    "descricao": "3 suítes, piscina, área gourmet.",
+    "precoInicial": 450000,
+    "tempoRestante": "01d 12h",
+    "categoria": "casa",
+    "imagem": "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg"
+  },
+  {
+    "id": 2,
+    "titulo": "Casa térrea aconchegante",
+    "descricao": "2 quartos, quintal grande.",
+    "precoInicial": 230000,
+    "tempoRestante": "03d 04h",
+    "categoria": "casa",
+    "imagem": "https://images.pexels.com/photos/259600/pexels-photo-259600.jpeg"
+  },
+  {
+    "id": 3,
+    "titulo": "Mansão com vista panorâmica",
+    "descricao": "6 quartos, cinema e hidromassagem.",
+    "precoInicial": 2500000,
+    "tempoRestante": "12h 55m",
+    "categoria": "casa",
+    "imagem": "https://images.pexels.com/photos/280229/pexels-photo-280229.jpeg"
+  },
+  {
+    "id": 4,
+    "titulo": "Casa de campo rústica",
+    "descricao": "Churrasqueira, lago e pomar.",
+    "precoInicial": 180000,
+    "tempoRestante": "04d 10h",
+    "categoria": "casa",
+    "imagem": "https://images.pexels.com/photos/164558/pexels-photo-164558.jpeg"
+  },
+  {
+    "id": 5,
+    "titulo": "Sobrado com garagem dupla",
+    "descricao": "3 dormitórios, escritório.",
+    "precoInicial": 320000,
+    "tempoRestante": "02d 21h",
+    "categoria": "casa",
+    "imagem": "https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg"
+  },
+
+  {
+    "id": 6,
+    "titulo": "Ferrari 488 Spider",
+    "descricao": "670cv, interior premium.",
+    "precoInicial": 1500000,
+    "tempoRestante": "05h 30m",
+    "categoria": "carro",
+    "imagem": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg"
+  },
+  {
+    "id": 7,
+    "titulo": "BMW M4 Competition",
+    "descricao": "510cv, tração traseira.",
+    "precoInicial": 650000,
+    "tempoRestante": "10h 15m",
+    "categoria": "carro",
+    "imagem": "https://images.pexels.com/photos/33940050/pexels-photo-33940050.jpeg"
+  },
+  {
+    "id": 8,
+    "titulo": "Mercedes AMG GT",
+    "descricao": "V8 Biturbo, interior esportivo.",
+    "precoInicial": 900000,
+    "tempoRestante": "09h 12m",
+    "categoria": "carro",
+    "imagem": "https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg"
+  },
+  {
+    "id": 9,
+    "titulo": "Porsche 911 Carrera",
+    "descricao": "Elegância e performance.",
+    "precoInicial": 1100000,
+    "tempoRestante": "02d 08h",
+    "categoria": "carro",
+    "imagem": "https://images.pexels.com/photos/34043220/pexels-photo-34043220.jpeg"
+  },
+  {
+    "id": 10,
+    "titulo": "Audi R8 V10",
+    "descricao": "Supercarro com motor V10.",
+    "precoInicial": 1200000,
+    "tempoRestante": "06h 44m",
+    "categoria": "carro",
+    "imagem": "https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg"
+  },
+
+  {
+    "id": 11,
+    "titulo": "Notebook Gamer RTX 4060",
+    "descricao": "16GB RAM, SSD 1TB.",
+    "precoInicial": 8200,
+    "tempoRestante": "11h 11m",
+    "categoria": "item",
+    "imagem": "https://images.pexels.com/photos/18105/pexels-photo.jpg"
+  },
+  {
+    "id": 12,
+    "titulo": "Câmera Canon EOS R",
+    "descricao": "Mirrorless profissional.",
+    "precoInicial": 7500,
+    "tempoRestante": "10h 02m",
+    "categoria": "item",
+    "imagem": "https://images.pexels.com/photos/1880855/pexels-photo-1880855.jpeg"
+  },
+  {
+    "id": 13,
+    "titulo": "iPhone 15 Pro Max",
+    "descricao": "256GB, Titanium.",
+    "precoInicial": 9500,
+    "tempoRestante": "08h 40m",
+    "categoria": "item",
+    "imagem": "https://images.pexels.com/photos/34018284/pexels-photo-34018284.jpeg"
+  },
+  {
+    "id": 14,
+    "titulo": "Xbox Series X",
+    "descricao": "1TB, 4K HDR.",
+    "precoInicial": 3800,
+    "tempoRestante": "02d 01h",
+    "categoria": "item",
+    "imagem": "https://images.pexels.com/photos/3823357/pexels-photo-3823357.jpeg"
+  },
+  {
+    "id": 15,
+    "titulo": "PlayStation 5 Digital",
+    "descricao": "Edição digital.",
+    "precoInicial": 3500,
+    "tempoRestante": "03d 05h",
+    "categoria": "item",
+    "imagem": "https://images.pexels.com/photos/34956925/pexels-photo-34956925.jpeg"
+  },
+
+  {
+    "id": 16,
+    "titulo": "Casa de praia com vista mar",
+    "descricao": "4 suítes, piscina infinita.",
+    "precoInicial": 950000,
+    "tempoRestante": "01d 18h",
+    "categoria": "casa",
+    "imagem": "https://images.pexels.com/photos/210617/pexels-photo-210617.jpeg"
+  },
+  {
+    "id": 17,
+    "titulo": "Casa rústica com lareira",
+    "descricao": "Local tranquila, vista para montanhas.",
+    "precoInicial": 300000,
+    "tempoRestante": "04d 04h",
+    "categoria": "casa",
+    "imagem": "https://images.pexels.com/photos/9899902/pexels-photo-9899902.jpeg"
+  },
+  {
+    "id": 18,
+    "titulo": "Casa compacta moderna",
+    "descricao": "Perfeita para casal.",
+    "precoInicial": 180000,
+    "tempoRestante": "02d 10h",
+    "categoria": "casa",
+    "imagem": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg"
+  },
+
+  {
+    "id": 19,
+    "titulo": "Honda Civic Si",
+    "descricao": "Turbo, esportivo leve.",
+    "precoInicial": 180000,
+    "tempoRestante": "14h 18m",
+    "categoria": "carro",
+    "imagem": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg"
+  },
+  {
+    "id": 20,
+    "titulo": "Toyota Corolla Altis",
+    "descricao": "Híbrido, econômico.",
+    "precoInicial": 160000,
+    "tempoRestante": "19h 50m",
+    "categoria": "carro",
+    "imagem": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg"
+  },
+  {
+    "id": 21,
+    "titulo": "Tesla Model 3",
+    "descricao": "100% elétrico.",
+    "precoInicial": 280000,
+    "tempoRestante": "07h 30m",
+    "categoria": "carro",
+    "imagem": "https://images.pexels.com/photos/110844/pexels-photo-110844.jpeg"
+  },
+
+  {
+    "id": 22,
+    "titulo": "Monitor 4K 32 polegadas",
+    "descricao": "Ideal para games e edição.",
+    "precoInicial": 2100,
+    "tempoRestante": "06h 22m",
+    "categoria": "item",
+    "imagem": "https://images.pexels.com/photos/1714208/pexels-photo-1714208.jpeg"
+  },
+  {
+    "id": 23,
+    "titulo": "Teclado Mecânico RGB",
+    "descricao": "Switch Blue, iluminação completa.",
+    "precoInicial": 450,
+    "tempoRestante": "01d 06h",
+    "categoria": "item",
+    "imagem": "https://images.pexels.com/photos/2115257/pexels-photo-2115257.jpeg"
+  },
+  {
+    "id": 24,
+    "titulo": "Smartwatch Galaxy Watch",
+    "descricao": "Monitoramento avançado de saúde.",
+    "precoInicial": 900,
+    "tempoRestante": "15h 15m",
+    "categoria": "item",
+    "imagem": "https://images.pexels.com/photos/267394/pexels-photo-267394.jpeg"
+  },
+
+  {
+    "id": 25,
+    "titulo": "Drone DJI Mini 3",
+    "descricao": "4K, ultraleve.",
+    "precoInicial": 3200,
+    "tempoRestante": "09h 05m",
+    "categoria": "item",
+    "imagem": "https://images.pexels.com/photos/16810234/pexels-photo-16810234.jpeg"
+  },
+  {
+    "id": 26,
+    "titulo": "Notebook MacBook Pro M2",
+    "descricao": "Tela Retina, 512GB.",
+    "precoInicial": 14000,
+    "tempoRestante": "13h 10m",
+    "categoria": "item",
+    "imagem": "https://images.pexels.com/photos/18105/pexels-photo.jpg"
+  },
+  {
+    "id": 27,
+    "titulo": "Kit Fotografia Profissional",
+    "descricao": "Tripé, ring light, fundo verde.",
+    "precoInicial": 600,
+    "tempoRestante": "02d 03h",
+    "categoria": "item",
+    "imagem": "https://images.pexels.com/photos/4993239/pexels-photo-4993239.jpeg"
+  },
+
+  {
+    "id": 28,
+    "titulo": "Casa minimalista nova",
+    "descricao": "2 quartos, excelente acabamento.",
+    "precoInicial": 260000,
+    "tempoRestante": "05d 02h",
+    "categoria": "casa",
+    "imagem": "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg"
+  },
+  {
+    "id": 29,
+    "titulo": "Fiat",
+    "descricao": "Modelo 2023, 4x4.",
+    "precoInicial": 165000,
+    "tempoRestante": "20h 10m",
+    "categoria": "carro",
+    "imagem": "https://images.pexels.com/photos/15221076/pexels-photo-15221076.jpeg"
+  },
+  {
+    "id": 30,
+    "titulo": "Smart TV 65 polegadas",
+    "descricao": "4K HDR, comando de voz.",
+    "precoInicial": 3500,
+    "tempoRestante": "16h 00m",
+    "categoria": "item",
+    "imagem": "https://images.pexels.com/photos/4440621/pexels-photo-4440621.jpeg"
+  }
+]

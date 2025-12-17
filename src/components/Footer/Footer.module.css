@@ -1,0 +1,52 @@
+.footer {
+  width: 100%;
+  background: #111;
+  color: #fff;
+  padding: 40px 0;
+  margin-top: 60px;
+  display: flex;
+  justify-content: center;
+}
+
+.footerContainer {
+  text-align: center;
+  max-width: 900px;
+  width: 100%;
+  padding: 0 20px;
+}
+
+.footerLogo {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #00d26a; /* verde elegante */
+}
+
+.footerText {
+  font-size: 14px;
+  color: #cccccc;
+  margin-bottom: 20px;
+}
+
+.footerLinks {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 20px;
+}
+
+.footerLinks a {
+  color: #00d26a;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footerLinks a:hover {
+  color: #fff;
+}
+
+.footerCopy {
+  font-size: 13px;
+  color: #777;
+}
